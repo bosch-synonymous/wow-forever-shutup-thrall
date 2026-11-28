@@ -1,0 +1,15 @@
+## Interface: 16001
+## Title: Shut Up, Thrall
+## Author: Synonymous_Bosch
+## X-License: MIT
+## IconTexture: Interface\AddOns\ShutUpThrall\Icon
+## Notes: Quiet Warchief's Blessing announcements and shared thunder. Lightning remains visible.
+## Version: 0.1.7
+## SavedVariables: ShutUpThrallDB
+## X-Flavor: Forever
+## X-Data-Build: 1.60.1.71037
+
+Data.lua
+Core.lua
+Capture.lua
+Main.lua

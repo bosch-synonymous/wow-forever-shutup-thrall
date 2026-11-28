@@ -1,0 +1,22 @@
+package-as: ShutUpThrall
+enable-nolib-creation: no
+
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
+
+ignore:
+  - AGENTS.md
+  - guidance
+  - shutup-thrall.code-workspace
+  - README.md
+  - tests
+  - tools
+  - doc
+  - docs
+  - lib
+  - scratch
+  - src/artwork
+
+move-folders:
+  ShutUpThrall/src/ShutUpThrall: ShutUpThrall

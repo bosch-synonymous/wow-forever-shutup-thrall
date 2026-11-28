@@ -1,0 +1,57 @@
+# Local research, screenshots, receipts, backups and downloaded test tooling
+/scratch/
+.release/
+
+# Game account data and local captures
+/WTF/
+/Screenshots/
+SavedVariables/
+
+# Python environments and generated caches
+__pycache__/
+*.py[cod]
+*.pyd
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Private local configuration and credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.git-credentials
+/.aws/
+/.ssh/
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Generated packages and temporary files
+*.zip
+*.bak
+*.tmp
+*.log
+*.orig
+*.rej
+
+# Local editor state; the portable shared .code-workspace may be committed
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+guidance
+AGENTS.md
